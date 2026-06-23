@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Programma Sapa Basqarıw</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(120deg,#d7f7d7,#7ee081);
+    color:#222;
+}
+
+/* HEADER */
+header{
+    background:#ffffffcc;
+    backdrop-filter: blur(5px);
+    padding:18px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    border-bottom:1px solid #ddd;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+}
+
+/* MENU */
+nav{
+    width:320px;
+    height:100vh;
+    overflow:auto;
+    background:#ffffffcc;
+    backdrop-filter: blur(5px);
+    border-right:1px solid #ddd;
+}
+
+nav button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:none;
+    text-align:left;
+    cursor:pointer;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+}
+
+nav button:hover{
+    background:#bff5c2;
+}
+
+/* CONTENT */
+section{
+    flex:1;
+    padding:25px;
+}
+
+.card{
+    display:none;
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.active{
+    display:block;
+}
+
+/* DIAGRAM */
+.diagram{
+    display:flex;
+    margin-top:15px;
+    gap:10px;
+}
+
+.box{
+    flex:1;
+    padding:10px;
+    background:#e6ffe6;
+    border:1px solid #66cc66;
+    text-align:center;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Programmalıq Támiynat Sapasın Basqarıw – 15 Mavzu
+</header>
+
+<div class="container">
+
+<nav>
+<button onclick="show(1)">1. Sapa usılları</button>
+<button onclick="show(2)">2. Ónim hám process sapası</button>
+<button onclick="show(3)">3. Sapa qadaǵalaw</button>
+<button onclick="show(4)">4. Nátiyjelilik hám isenimlilik</button>
+<button onclick="show(5)">5. Sapa faktorları</button>
+<button onclick="show(6)">6. Sapa kórsetkishleri</button>
+<button onclick="show(7)">7. Muǵdarlıq bahalaw</button>
+<button onclick="show(8)">8. Sapa kriteriyaları</button>
+<button onclick="show(9)">9. Standartlar</button>
+<button onclick="show(10)">10. Sertifikatlaw</button>
+<button onclick="show(11)">11. Sapa basqarıw</button>
+<button onclick="show(12)">12. Óndiris processi</button>
+<button onclick="show(13)">13. Testlew túrleri</button>
+<button onclick="show(14)">14. Sınaw metodları</button>
+<button onclick="show(15)">15. Rawajlanıw basqıshı</button>
+</nav>
+
+<section>
+
+<div id="1" class="card active">
+<h2>Sapa usılları</h2>
+<p>Testlew, review, audit hám verification arqalı sapanı támiyinlew.</p>
+</div>
+
+<div id="2" class="card">
+<h2>Ónim hám process sapası</h2>
+<p>Ónim – natije, process – islep shıǵıw barısı.</p>
+
+<div class="diagram">
+<div class="box">Process</div>
+<div class="box">→</div>
+<div class="box">Ónim</div>
+</div>
+</div>
+
+<div id="3" class="card"><h2>Sapa qadaǵalaw</h2><p>Har etapta test hám tekseriw.</p></div>
+<div id="4" class="card"><h2>Nátiyjelilik hám isenimlilik</h2><p>Tez hám qátesiz jumıs.</p></div>
+<div id="5" class="card"><h2>Sapa faktorları</h2><p>Komanda, texnologiya, talablar.</p></div>
+<div id="6" class="card"><h2>Sapa kórsetkishleri</h2><p>Performance, security, usability.</p></div>
+<div id="7" class="card"><h2>Muǵdarlıq bahalaw</h2><p>KPI hám metrics.</p></div>
+<div id="8" class="card"><h2>Sapa kriteriyaları</h2><p>ISO standartlar.</p></div>
+<div id="9" class="card"><h2>Standartlar</h2><p>ISO/IEC 25010, IEEE.</p></div>
+<div id="10" class="card"><h2>Sertifikatlaw</h2><p>Rasmiy tasdiqlash.</p></div>
+<div id="11" class="card"><h2>Sapa basqarıw</h2><p>Jalpi control sisteması.</p></div>
+<div id="12" class="card"><h2>Óndiris processi</h2><p>Design → Code → Test → Deploy</p></div>
+<div id="13" class="card"><h2>Testlew túrleri</h2><p>Unit, Integration, System test.</p></div>
+<div id="14" class="card"><h2>Sınaw metodları</h2><p>Black box hám White box.</p></div>
+<div id="15" class="card"><h2>Rawajlanıw basqıshı</h2><p>CI/CD arqalı jetilistiriw.</p></div>
+
+</section>
+</div>
+
+<script>
+function show(id){
+    let cards=document.querySelectorAll(".card");
+    cards.forEach(c=>c.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
